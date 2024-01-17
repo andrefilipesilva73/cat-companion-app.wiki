@@ -3,7 +3,7 @@ Write an application using **Kotlin** that utilises the Cat API (https://thecata
 > [!NOTE]
 > Tip: The Cat API provides OpenAPI Spec and Postman docs.
 
-## The Product Requirements 📋
+# The Product Requirements 📋
 
 My Application should have the following functionalities:
 1. A screen with a list of cat breeds, with the following info:
@@ -25,7 +25,7 @@ Component.
 9. Pressing on one of the list elements (be it in whatever screen) it should open the
 detailed view of a breed.
 
-## The Technical Requirements 🤖
+# The Technical Requirements 🤖
 
 * MVVM architecture
 * Usage of Jetpack Compose for UI building
@@ -39,7 +39,7 @@ Bonus points:
 * Modular design
 * Integration and E2e tests
 
-## Some Considerations 🤔
+# Some Considerations 🤔
 
 This app shoulb be evaluated on:
 1. Implementation of the stated requirements
