@@ -1,5 +1,3 @@
-# The Challenge 🎯
-
 Write an application using **Kotlin** that utilises the Cat API (https://thecatapi.com/). I can implement the UI as I prefer. I'm free to use any libraries that I consider appropriate solutions to my technical needs. Also, I should write a short readme explaining the strategies decided during the development of this challenge.
 
 > [!NOTE]
